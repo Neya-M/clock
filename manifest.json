@@ -1,0 +1,13 @@
+{
+  "minVersion": 2,
+  "manifestVersion": 2,
+  "appVersion": "v1.0.0",
+  "waf": true,
+  "id": "com.mesquito.clock",
+  "name": "clock",
+  "author": "The_Rainy_Parakeet",
+  "description": "Track your daily goals",
+  "repo": "https://github.com",
+  "icon": "icon.png",
+  "entrypoint": "index.html"
+}
